@@ -1,3 +1,16 @@
+> **Ojin fork.** This fork carries the Ojin avatar plugin (`livekit-plugins-ojin`) while it is in review upstream at [livekit/agents#7162](https://github.com/livekit/agents/pull/7162). There is no PyPI package yet: install from the pinned tag, `livekit-plugins-ojin-1.8.0-preview.1`, for example with uv:
+>
+> ```toml
+> [tool.uv.sources]
+> livekit-plugins-ojin = { git = "https://github.com/ojinai/livekit-agents.git", tag = "livekit-plugins-ojin-1.8.0-preview.1", subdirectory = "livekit-plugins/livekit-plugins-ojin" }
+> ```
+>
+> Try it live: https://demo.ojin.ai/livekit/ | Guide: https://docs.ojin.ai/integrations/livekit | Demo source: https://github.com/ojinai/livekit-demo
+>
+> The upstream README follows unchanged.
+
+---
+
 <!--BEGIN_BANNER_IMAGE-->
 
 <picture>
